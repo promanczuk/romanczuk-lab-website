@@ -4,7 +4,7 @@ image:
 role: ma-student
 group: member
 links:
-  e-mail: ceric.rauch@student.hu-berlin.de
+  e-mail: cedric.rauch@student.hu-berlin.de
   github: racenico
   linkedin: Cedric Rauch
 ---
