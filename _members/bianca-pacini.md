@@ -1,6 +1,6 @@
 ---
 name:   Bianca Pacini
-image:   
+image:  /images/people/bianca-pacini.jpeg
 role:   student # possible roles: postdoc, phd, student
 group:  member      # possible values: member, alumn    
 links:              # remove link categories that you do not want to include / you dot have
