@@ -1,7 +1,7 @@
 ---
 name:   Bianca Pacini
-image:   
-role:   student # possible roles: postdoc, phd, student
+image:  /images/people/bianca-pacini.jpeg
+role:   ma-student # possible roles: postdoc, phd, student
 group:  member      # possible values: member, alumn    
 links:              # remove link categories that you do not want to include / you dot have
   email: bianca(dot)pacini ( at ) hu-berlin (dot)  de # The template uses a simple mailto link, I suggest to use text subtitution as shown to stop basic bot from scraping the email address
